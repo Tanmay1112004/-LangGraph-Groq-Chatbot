@@ -4,6 +4,11 @@ This project demonstrates a **workflow-based AI chatbot** using **LangGraph** an
 It processes user messages through multiple nodes including preprocessing, sentiment analysis, and generates AI responses.  
 
 ---
+![demo](https://github.com/Tanmay1112004/LangGraph-Groq-Chatbot/blob/main/%F0%9F%A4%96%20LangGraph%20%2B%20Groq%20Chatbot/screenshots/Screenshot%202025-09-25%20133312.png)
+
+![demo](https://github.com/Tanmay1112004/LangGraph-Groq-Chatbot/blob/main/%F0%9F%A4%96%20LangGraph%20%2B%20Groq%20Chatbot/screenshots/Screenshot%202025-09-25%20133454.png)
+
+---
 
 ## 🚀 Features
 
