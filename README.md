@@ -49,7 +49,7 @@ Each message flows through deterministic processing steps, enabling modularity a
 
 ![Image](https://miro.medium.com/v2/resize%3Afit%3A2000/1%2AkPMQlxSsiR2UIpc8uYOlZg.gif)
 
-![Image](https://gradio-builds.s3.amazonaws.com/assets/MultimodalChatbot.png)
+
 
 ---
 
